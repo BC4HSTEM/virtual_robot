@@ -26,9 +26,12 @@ public class Config {
     public static final double FIELD_WIDTH = 648;
 
     /**
-     * Whether to use "Virtual Gamepad" (true -> Virtual gamepad, false -> Real gamepad)
+     * Whether to use "Virtual Gamepad" (true -> Virtual gamepad, false -> Real gamepad).
+     * Start with -Dlab.gamepad=real to drive with plugged-in or Bluetooth controllers
+     * (press Start+A on a controller for gamepad1, Start+B for gamepad2).
      */
-    public static final boolean USE_VIRTUAL_GAMEPAD = true;
+    public static final boolean USE_VIRTUAL_GAMEPAD =
+            !"real".equalsIgnoreCase(System.getProperty("lab.gamepad", "virtual"));
 
     /**
      * The image object for the field.
