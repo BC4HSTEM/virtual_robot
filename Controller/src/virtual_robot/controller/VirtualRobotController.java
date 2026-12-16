@@ -1018,7 +1018,7 @@ public class VirtualRobotController {
         private Thread[] rumbleThreads = new Thread[2];
 
         public RealGamePadHelper(){
-            controller = new ControllerManager(2);
+            controller = new ControllerManager();  // default (4) works with old and new Jamepad
             controller.initSDLGamepad();
         }
 
