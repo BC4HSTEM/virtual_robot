@@ -2,6 +2,7 @@ package virtual_robot.config;
 
 import com.qualcomm.robotcore.hardware.configuration.MotorType;
 import javafx.scene.image.Image;
+import javafx.scene.paint.Color;
 import virtual_robot.controller.Game;
 import virtual_robot.controller.VirtualBot;
 import virtual_robot.games.Decode;
@@ -69,4 +70,11 @@ public class Config {
      *  Default Robot Configuration
      */
     public static final Class<? extends VirtualBot> DEFAULT_BOT = MecanumBot.class;
+
+    public static final boolean SHOW_BLINKIN = true;
+
+    public static final Color BLINKIN_COLOR_1 = Color.web("#ff8a3d");
+
+    public static final Color BLINKIN_COLOR_2 = Color.web("#3ddc97");
+
 }
